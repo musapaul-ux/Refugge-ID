@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">Personal-learning</string>
+    <string name="country">Republic of  Uganda</string>
+    <string name="ID_type">Refugee Identity Card</string>
+    <string name="name">ALEX MUSA</string>
+    <string name="sex">Male</string>
+    <string name="expiry_date">05-May-2027</string>
+    <string name="issuance_date">05-May-2022</string>
+    <string name="nationality">South Sudan</string>
+    <string name="date_of_birth">23-Jun-2004</string>
+    <string name="individual_Id">DLL-00048876</string>
+</resources>
